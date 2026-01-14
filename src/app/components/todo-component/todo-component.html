@@ -1,0 +1,28 @@
+<app-todo-counter></app-todo-counter>
+
+<hr>
+
+<button #fetchButton>Fetch Random Todo</button>
+
+<div *ngIf="randomTodo$ | async as todo">
+  <h3>Random Todo</h3>
+  <p>ID: {{ todo.id }}</p>
+  <p>Title: {{ todo.title }}</p>
+  <p>Completed: {{ todo.completed }}</p>
+</div>
+
+<hr>
+
+<h2>Even ID Todos</h2>
+
+<ul>
+  <li *ngFor="let todo of todos$ | async">
+    {{ todo.id }} - {{ todo.title }}
+  </li>
+</ul>
+
+
+
+
+
+

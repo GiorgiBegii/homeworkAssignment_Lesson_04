@@ -1,0 +1,16 @@
+<div>
+  <h2>Todo for ID {{ counterStore.counter$ | async }}</h2>
+
+  <div *ngIf="todo$ | async as todo; else loading">
+    <p>ID: {{ todo.id }}</p>
+    <p>Title: {{ todo.title }}</p>
+    <p>Completed: {{ todo.completed }}</p>
+  </div>
+
+  <ng-template #loading>
+    <p>Loading...</p>
+  </ng-template>
+
+  <button (click)="decrement()">-</button>
+  <button (click)="increment()">+</button>
+</div>
