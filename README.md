@@ -17,14 +17,14 @@ decrement buttons
 src/app/  
 ├─ [components/](https://github.com/GiorgiBegii/homeworkAssignment_Lesson_04/tree/main/src/app/components)  
 │  ├─ [todo-component/](https://github.com/GiorgiBegii/homeworkAssignment_Lesson_04/tree/main/src/app/components/todo-component)  
-│  │  ├─ todo-component.html
-│  │  ├─ todo-component.scss
-│  │  ├─ todo-component.ts
-│  ├─ [todo-counter/](https://github.com/GiorgiBegii/homeworkAssignment_Lesson_04/tree/main/src/app/components/todo-counter) 
-│  │  ├─ todo-counter.html
-│  │  ├─ todo-counter.scss
-│  │  ├─ todo-counter.ts
+│  │  ├─ todo-component.html  
+│  │  ├─ todo-component.scss  
+│  │  ├─ todo-component.ts  
+│  ├─ [todo-counter/](https://github.com/GiorgiBegii/homeworkAssignment_Lesson_04/tree/main/src/app/components/todo-counter)  
+│  │  ├─ todo-counter.html  
+│  │  ├─ todo-counter.scss  
+│  │  ├─ todo-counter.ts  
 ├─ [services/](https://github.com/GiorgiBegii/homeworkAssignment_Lesson_04/tree/main/src/app/services)  
-│  ├─ todo-service.ts 
+│  ├─ todo-service.ts  
 ├─ [stores/](https://github.com/GiorgiBegii/homeworkAssignment_Lesson_04/tree/main/src/app/stores)  
-│  ├─ counter.store.ts 
+│  ├─ counter.store.ts  
